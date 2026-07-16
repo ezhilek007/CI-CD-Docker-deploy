@@ -12,6 +12,7 @@ pipeline {
                 // Pulls your index.html and Dockerfile from Git
                 checkout scm
             }
+        }
 
         stage ("Build Docker Image") {
             steps {
